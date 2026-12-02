@@ -1,11 +1,12 @@
-## Contributing to meridian-planner
+# Contributing to meridian-planner
 
+## Development Setup
 ```bash    
     git clone https://github.com/scraping83-lab/meridian-planner
     cd meridian-planner
     npm test
 ```
-# There are no dependencies to install. Node 20 or newer. 
+There are no dependencies to install. Node 20 or newer. 
 
 ## Pull requests
 
