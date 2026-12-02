@@ -22,7 +22,7 @@ body:
         1. Call planWeek with ...
         2. Inspect the returned plan
     validations: 
-    required: true 
+      required: true 
   - type: textarea
     id: expected
     attributes: 
