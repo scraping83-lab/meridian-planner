@@ -5,7 +5,7 @@ labels: ["bug"]
 body:
   - type: markdown
     attributes: 
-      values: "Thanks for taking the time to file a bug. Please fill in every section."
+      value: "Thanks for taking the time to file a bug. Please fill in every section."
   - type: textarea
     id: what-happened
     attributes: 
@@ -15,14 +15,14 @@ body:
     validations: 
       required: true
   - type: textarea
-     id: steps
-     attributes: 
-       label: Steps to reproduce
-       placeholder: |
-         1. Call planWeek with ...
-         2. Inspect the returned plan
-      validations: 
-        required: true 
+    id: steps
+    attributes: 
+      label: Steps to reproduce
+      placeholder: |
+        1. Call planWeek with ...
+        2. Inspect the returned plan
+    validations: 
+    required: true 
   - type: textarea
     id: expected
     attributes: 
@@ -30,7 +30,7 @@ body:
     validations:
       required: true
   - type: input 
-    id: Version 
+    id: version 
     attributes: 
       label: Version
       description: Output of `npm ls meridian-planner`, or the commit you are on. 
