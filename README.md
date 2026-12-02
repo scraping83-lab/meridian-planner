@@ -23,3 +23,7 @@ npm test
 ```
 
 No dependencies. Node 20 or newer.
+
+
+# Please go through all the instruction clearly before raising the PR. Follow the guidelines for better review process. If not the review process may be delayed
+
