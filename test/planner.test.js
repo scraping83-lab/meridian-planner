@@ -50,5 +50,5 @@ test("business days exclude weekends and unknown day", async () => {
   const { isBusinessDay } = await import("../src/planner.js");
   assert.equal(isBusinessDay("Monday"), true);
   assert.equal(isBusinessDay("Sunday"), false);
-  asswert.equal(isBusinessDay("Someday"),false);
+  assert.equal(isBusinessDay("Someday"),false);
 });
