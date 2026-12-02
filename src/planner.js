@@ -26,5 +26,5 @@ export function totalMinutes(plan) {
 }
 
 export function isBusinessDay(day) {
-  return  WEEKDAYS.include(day) && !isWeekend(day);
+  return  WEEKDAYS.includes(day) && !isWeekend(day);
 }
